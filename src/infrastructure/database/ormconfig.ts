@@ -5,7 +5,7 @@ import {
   initializeTransactionalContext,
   addTransactionalDataSource,
 } from 'typeorm-transactional';
-// import { SeederOptions } from 'typeorm-extension';
+import { SeederOptions } from 'typeorm-extension';
 require('dotenv').config();
 
 initializeTransactionalContext();
@@ -14,7 +14,7 @@ let dataSourceInstance: DataSource | null = null;
 
 export const dataSourceOptions = (
   configService: ConfigService,
-): DataSourceOptions => ({
+): DataSourceOptions & SeederOptions => ({
   type: 'postgres',
   host: configService.get<string>('DB_HOST'),
   port: configService.get<number>('DB_PORT'),
@@ -25,8 +25,8 @@ export const dataSourceOptions = (
   synchronize: false,
   migrationsTableName: 'migrations',
   migrations: ['dist/infrastructure/database/migrations/*.js'],
-//   seeds: ['dist/infrastructure/database/seeders/*.js'],
-//   seedTracking: true,
+  seeds: ['dist/infrastructure/database/seeders/*.js'],
+  seedTracking: true,
   logging: true
 });
 export const dataSource = (() => {

@@ -62,7 +62,7 @@ export class CreateOrganizations1756105416405
                     {
                         name: 'updated_at',
                         type: 'timestamp',
-                        isNullable: true,
+                        default: 'now()'
                     },
                     {
                         name: 'deleted_at',

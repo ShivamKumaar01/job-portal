@@ -1,0 +1,62 @@
+[
+    {
+        "name": "TechNova Solutions",
+        "companyEmail": "contact@technova.com",
+        "description": "A software company specializing in cloud and AI solutions.",
+        "website": "https://www.technova.com"
+    },
+    {
+        "name": "GreenLeaf Innovations",
+        "companyEmail": "info@greenleaf.io",
+        "description": "Focused on sustainable and eco-friendly technologies.",
+        "website": "https://www.greenleaf.io"
+    },
+    {
+        "name": "FinEdge Corp",
+        "companyEmail": "support@finedge.com",
+        "description": "Fintech company delivering modern banking solutions.",
+        "website": "https://www.finedge.com"
+    },
+    {
+        "name": "HealthBridge Systems",
+        "companyEmail": "hello@healthbridge.org",
+        "description": "Healthcare software and digital patient management systems.",
+        "website": "https://www.healthbridge.org"
+    },
+    {
+        "name": "EduSpark Labs",
+        "companyEmail": "team@eduspark.edu",
+        "description": "EdTech startup creating online learning platforms.",
+        "website": "https://www.eduspark.edu"
+    },
+    {
+        "name": "BuildRight Constructions",
+        "companyEmail": "office@buildright.com",
+        "description": "Construction and infrastructure development company.",
+        "website": "https://www.buildright.com"
+    },
+    {
+        "name": "RetailHub Pvt Ltd",
+        "companyEmail": "sales@retailhub.com",
+        "description": "E-commerce and retail management solutions.",
+        "website": "https://www.retailhub.com"
+    },
+    {
+        "name": "MediaWave Studios",
+        "companyEmail": "connect@mediawave.studio",
+        "description": "Digital media, marketing, and branding agency.",
+        "website": "https://www.mediawave.studio"
+    },
+    {
+        "name": "LogiTrack Systems",
+        "companyEmail": "info@logitrack.io",
+        "description": "Logistics and supply chain optimization solutions.",
+        "website": "https://www.logitrack.io"
+    },
+    {
+        "name": "CyberShield Security",
+        "companyEmail": "security@cybershield.com",
+        "description": "Cybersecurity services and risk management.",
+        "website": "https://www.cybershield.com"
+    }
+]

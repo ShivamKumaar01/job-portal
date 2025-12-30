@@ -64,7 +64,7 @@ export class CreateApplications1756105416440
           {
             name: 'updated_at',
             type: 'timestamp',
-            isNullable: true,
+            default: 'now()'
           },
           {
             name: 'deleted_at',

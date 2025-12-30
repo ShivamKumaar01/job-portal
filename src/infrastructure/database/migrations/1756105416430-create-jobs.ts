@@ -75,7 +75,7 @@ export class CreateJobs1756105416430 implements MigrationInterface {
                     {
                         name: 'updated_at',
                         type: 'timestamp',
-                        isNullable: true,
+                        default: 'now()'
                     },
                     {
                         name: 'deleted_at',
