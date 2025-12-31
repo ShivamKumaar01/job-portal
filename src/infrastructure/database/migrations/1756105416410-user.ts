@@ -36,7 +36,7 @@ export class CreateUsers1756105416410 implements MigrationInterface {
                     {
                         name: 'name',
                         type: 'varchar',
-                        length: '255',
+                        length: '50',
                         isNullable: false,
                     },
                     {

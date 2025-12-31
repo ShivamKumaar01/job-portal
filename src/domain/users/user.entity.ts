@@ -21,7 +21,7 @@ export class User {
     @Column({ type: 'char', length: 36, nullable: false, unique: true})
     uuid: string;
 
-    @Column({ type: 'varchar', length: 255, nullable: false })
+    @Column({ type: 'varchar', length: 50, nullable: false })
     name: string;
 
     @Column({ type: 'varchar', unique: true, nullable: false })
@@ -34,10 +34,10 @@ export class User {
     role: UserRole;
 
     @Column({ type: 'varchar', nullable: true })
-    resumeUrl: string;
+    resumeUrl?: string | null;
 
     @Column({ type: 'varchar', nullable: true })
-    resumePublicId: string;
+    resumePublicId?: string| null;
 
     @ManyToOne(() => Organization, { nullable: true, onDelete: 'CASCADE' })
     @JoinColumn({ name: 'organization_id' })
