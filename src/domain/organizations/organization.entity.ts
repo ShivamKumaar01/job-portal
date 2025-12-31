@@ -18,16 +18,16 @@ export class Organization {
     @Column({ type: 'char', length: 36, nullable: false, unique: true })
     uuid: string;
 
-    @Column({ type: 'varchar', length: 255, nullable: false })
+    @Column({ type: 'varchar', length: 50, nullable: false })
     name: string;
 
-    @Column({ type: 'varchar', length: 255, unique: true, nullable: false })
+    @Column({ type: 'varchar', length: 50, unique: true, nullable: false })
     companyEmail: string;
 
     @Column({ type: 'text', nullable: true })
     description: string;
 
-    @Column({ type: 'varchar', length: 255, nullable: true })
+    @Column({ type: 'varchar', length: 255, nullable: false })
     website: string;
 
     @OneToMany(() => User, (user) => user.organization, { cascade: true })

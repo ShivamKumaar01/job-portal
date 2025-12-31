@@ -4,6 +4,7 @@ import { AppHandler } from './app.service';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { dataSource, dataSourceOptions } from './infrastructure/database/ormconfig';
+import { RegisterOrganizationModule } from './features/register-organization/register-organization.module';
 
 @Module({
   imports: [
@@ -17,6 +18,7 @@ import { dataSource, dataSourceOptions } from './infrastructure/database/ormconf
         return dataSource;
       },
     }),
+    RegisterOrganizationModule,
   ],
   controllers: [AppController],
   providers: [AppHandler],

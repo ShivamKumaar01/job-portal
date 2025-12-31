@@ -33,13 +33,13 @@ export class CreateOrganizations1756105416405
                     {
                         name: 'name',
                         type: 'varchar',
-                        length: '255',
+                        length: '50',
                         isNullable: false,
                     },
                     {
                         name: 'companyEmail',
                         type: 'varchar',
-                        length: '255',
+                        length: '50',
                         isUnique: true,
                         isNullable: false,
                     },
@@ -52,7 +52,7 @@ export class CreateOrganizations1756105416405
                         name: 'website',
                         type: 'varchar',
                         length: '255',
-                        isNullable: true,
+                        isNullable: false,
                     },
                     {
                         name: 'created_at',
